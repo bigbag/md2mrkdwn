@@ -1,15 +1,15 @@
 [project]
 name = "md2mrkdwn"
-version = "0.4.5"
+version = "0.4.6"
 description = "Convert Markdown to Slack mrkdwn format"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{ name = "Pavel Liashkov", email = "pavel.liashkov@protonamil.com" }]
 keywords = ["markdown", "slack", "mrkdwn", "converter", "formatting"]
 classifiers = [
     "Development Status :: 4 - Beta",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
